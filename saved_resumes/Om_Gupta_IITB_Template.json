@@ -1,0 +1,349 @@
+{
+  "personal_info": {
+    "name": "Om Gupta",
+    "degree": "Computer Science & Engineering",
+    "institution": "Sikkim Manipal Institute of Technology",
+    "specialization": "AIML",
+    "contact": {
+      "email": "robom.915@gmail.com",
+      "phone": "+91 9076150904",
+      "github": {
+        "username": "Omzee15",
+        "url": "https://github.com/Omzee15"
+      },
+      "linkedin": {
+        "profile": "Om Gupta",
+        "url": "https://www.linkedin.com/in/om-gupta915/"
+      }
+    },
+    "profile_image": "/Users/pikachu/Desktop/J/Create/Resume_Builder/png-clipart-manipal-academy-of-higher-education-sikkim-manipal-university-sikkim-manipal-institute-of-technology-manipal-university-jaipur-student-text-people-thumbnail.png"
+  },
+  "education": [
+    {
+      "level": "Graduation",
+      "university": "AICTE",
+      "institute": "SMIT",
+      "year": "2023-26",
+      "score": "8.1",
+      "score_type": "CPI"
+    },
+    {
+      "level": "Diploma(Robotics)",
+      "university": "MSBTE",
+      "institute": "VES Polytechnic",
+      "year": "2020-23",
+      "score": "81.4",
+      "score_type": "%"
+    },
+    {
+      "level": "Schooling",
+      "university": "ICSE",
+      "institute": "HFS",
+      "year": "2020",
+      "score": "91.1",
+      "score_type": "%"
+    }
+  ],
+  "areas_of_interest": [
+    "Full Stack AI development",
+    "Machine Learning",
+    "Software engineering",
+    "Performance modeling"
+  ],
+  "relevant_courses": [
+    "Machine Learning",
+    "Natural Language Processing",
+    "Internet of Things",
+    "Data-Base Management",
+    "Digital Image Processing",
+    "Robotics"
+  ],
+  "relevant_projects": [
+    {
+      "title": "Explainable AI",
+      "tools_technologies": [
+        "Python",
+        "MatplotLib",
+        "Scikit-Learn",
+        "SHAP",
+        "Pandas",
+        "Lime"
+      ],
+      "description": [
+        "Explainable AI is the breakdown of the blackbox behind ML models trustable and easier to understand.",
+        "Built an interactive Explainer Dashboard for the Titanic Survival Prediction model using Random Forest.",
+        "Highlighted the feature dependencies of the model, explaining the black-box nature of ML models.",
+        "Enhanced interpretability by visualizing feature importance, SHAP values, and decision boundaries."
+      ]
+    },
+    {
+      "title": "AI-Powered Mock Interview Assistant",
+      "tools_technologies": [
+        "Google Gemini Audio-to-Audio API",
+        "LangChain",
+        "Python",
+        "JavaScript",
+        "Netlify"
+      ],
+      "description": [
+        "Developed a full-stack web application to simulate real-time mock interviews using Google Gemini's audio-to-audio API.",
+        "Integrated LangChain for managing multi-turn contextual conversations in a dynamic interview flow.",
+        "Enabled resume upload and parsing to generate personalized AI-driven feedback and improvement suggestions.",
+        "Deployed the application to a live website, accessible at omtnp.netlify.app."
+      ],
+      "live_url": "https://omtnp.netlify.app/"
+    },
+    {
+      "title": "Indian Sign Language to Text",
+      "tools_technologies": [
+        "Cvzone",
+        "OpenCV",
+        "Google Teachable Machine",
+        "Python"
+      ],
+      "description": [
+        "Built a machine learning model to recognize Indian Sign Language gestures using Cvzone for hand tracking and Google Teachable Machine for classification.",
+        "Deployed a real-time gesture-to-text conversion system, enhancing accessibility for the hearing-impaired."
+      ]
+    },
+    {
+      "title": "Voice-based AI Calling Assistant",
+      "tools_technologies": [
+        "Python",
+        "Twilio API",
+        "Gemini AI (Custom-Tuned)",
+        "FastAPI"
+      ],
+      "description": [
+        "Designed and deployed a voice-based AI assistant system that handles real-time phone call interactions using a custom-tuned Gemini AI model.",
+        "Integrated Twilio API to enable voice call functionality and communication with end users via phone.",
+        "Developed a custom NLP pipeline to process voice inputs and generate context-aware, human-like responses.",
+        "Built a scalable FastAPI backend to manage voice-to-text transcription, model inference, and real-time response delivery.",
+        "Project available for testing via phone call at: +1 (914) 362 3092"
+      ],
+      "test_phone": "+1 (914) 362 3092"
+    },
+    {
+      "title": "Data-Driven Personal Finance Analyzer & Interactive Chatbot",
+      "tools_technologies": [
+        "Python",
+        "Pandas",
+        "Plotly Dash",
+        "FastAPI",
+        "Gemini (Fine-Tuned)"
+      ],
+      "description": [
+        "Parsed and normalized bank statement CSVs using Pandas; implemented automated transaction categorization and enrichment pipelines.",
+        "Conducted statistical and time-series analyses to compute cash flow, spending trends, and category-wise summaries; rendered interactive visualizations via Plotly Dash.",
+        "Developed a FastAPI backend integrating GPT-4–based NLP for a real-time chat interface; supported natural-language queries over transactional data."
+      ]
+    },
+    {
+      "title": "Natural Language to Circuit AI",
+      "tools_technologies": [
+        "Python",
+        "TensorFlow",
+        "Hugging Face",
+        "FastAPI",
+        "PyQt",
+        "Schemdraw",
+        "KiCad API"
+      ],
+      "description": [
+        "Developed an AI-powered system that converts natural language prompts into schematic diagrams, PCB designs, and the corresponding circuit code.",
+        "Integrated Schemdraw and KiCad API to automate circuit visualization and PCB design generation.",
+        "Built an interactive desktop application using PyQt, which enables users to modify and refine circuits with real-time feedback.",
+        "Implemented a FastAPI backend to handle model inference and circuit generation efficiently."
+      ]
+    }
+  ],
+  "other_projects": [
+    {
+      "title": "Web Controlled RC Car",
+      "tools_technologies": [
+        "Raspberry Pi",
+        "Python",
+        "WebRTC",
+        "Flask",
+        "OpenCV"
+      ],
+      "description": [
+        "Developed an RC car controllable over the internet using WebRTC giving almost unlimited range of control using a Raspberry Pi for communication. Integrated live video streaming and remote control functionality"
+      ]
+    },
+    {
+      "title": "Drone Delivery System",
+      "tools_technologies": [
+        "Google Maps API",
+        "Python",
+        "Gazebo",
+        "MAVLink",
+        "Raspberry Pi"
+      ],
+      "description": [
+        "Designed a drone delivery system with optimized navigation using Google Maps API to compute the shortest road route.",
+        "Developed an algorithm to convert routes into (distance, turn angle) instructions.",
+        "Translated the route instructions to control the Drone Throttle via Mavlink."
+      ]
+    },
+    {
+      "title": "SQLMate : Natural Language MySQL Interaction",
+      "tools_technologies": [
+        "Python",
+        "Gemini",
+        "MySQL"
+      ],
+      "description": [
+        "SQLMate is a smart AI-powered MySQL assistant that allows users to interact with their databases using natural language queries. It seamlessly converts human-like requests into SQL queries and executes them while ensuring safety, accuracy, and user control."
+      ]
+    },
+    {
+      "title": "Podcast Generator & Communication over Documents",
+      "tools_technologies": [
+        "Python",
+        "Gemini LLM",
+        "Koroko (TTS)"
+      ],
+      "description": [
+        "Built an AI system that converts documents into podcast-style audio.",
+        "Allows communication over document with pointer referencing"
+      ]
+    },
+    {
+      "title": "College Hostel Marketplace App",
+      "tools_technologies": [
+        "React Native",
+        "Firebase",
+        "Razorpay",
+        "Node.js"
+      ],
+      "description": [
+        "Developed a college-exclusive second-hand marketplace for hostel students to buy and sell items.",
+        "Implemented a secure negotiation system and an anonymous transaction model. along with an automated payment system using Razorpay for unlocking seller contact details, ensuring platform sustainability."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "programming_scripting_languages": [
+      "Python",
+      "C++",
+      "C",
+      "SQL"
+    ],
+    "tools_libraries": [
+      "Tenserflow",
+      "LangChain",
+      "Langraph",
+      "OpenCV",
+      "LaTeX",
+      "PyFirmata"
+    ],
+    "hardware": [
+      "Arduino (Uno, Nano)",
+      "Raspberry Pi",
+      "Jetson Nano",
+      "Esp32",
+      "PCB Designing"
+    ],
+    "simulators": [
+      "MATLAB",
+      "Blender",
+      "TinkerCad",
+      "Fusion 360"
+    ]
+  },
+  "work_experience": [
+    {
+      "position": "Independent Researcher",
+      "organization": "Self-Initiated",
+      "duration": "Summer 2024",
+      "mentors": [
+        "J. Prachi, PhD, USA",
+        "K. Umesh, PhD, USA"
+      ],
+      "description": [
+        "Conducted research on utilizing Hugging Face models and studying the machine learning pipeline.",
+        "Explored model fine-tuning, data pre processing, and deployment strategies to enhance understanding of end-to-end AI workflows.",
+        "Gained hands-on experience in implementing and optimizing transformer-based models for various applications."
+      ]
+    },
+    {
+      "position": "Intern",
+      "organization": "Parallax Labs",
+      "duration": "June'22 - August'22",
+      "description": [
+        "Blender Add-On for Advanced Asset Collaboration",
+        "Developed a Python-based Blender add-on enabling 3D modelers to access and integrate assets from a shared repository without full project files.",
+        "Improved team collaboration and work flow through seamless integration and secure, version-controlled asset sharing."
+      ]
+    },
+    {
+      "position": "J.P. Morgan Chase & Co. Software Engineering Job Simulation",
+      "organization": "via Forage",
+      "duration": "April'25",
+      "description": [
+        "Built a transaction processing system (Midas Core) using Spring Boot, validating financial transactions and managing user balances with Spring Data JPA and H2 database.",
+        "Integrated the system with an external Incentives API and developed a REST API to enable user balance queries.",
+        "Employed Apache Kafka for asynchronous processing and performed integration testing using embedded Kafka."
+      ]
+    },
+    {
+      "position": "Boston Consulting Group (BCG) GenAI Job Simulation",
+      "organization": "via Forage",
+      "duration": "Mar'25",
+      "description": [
+        "Completed a simulation project focused on developing an AI-powered financial chatbot for BCG's GenAI Consulting team.",
+        "Utilized Python and pandas to manipulate financial datasets and extract insights from SEC 10-K and 10-Q filings.",
+        "Implemented rule-based logic to interpret complex financial data and deliver user-friendly analysis through the chatbot interface."
+      ]
+    },
+    {
+      "position": "AI & Robotics Developer at iHub",
+      "project": "SmitBot: AI-Powered Educational Companion for Kids",
+      "tools_technologies": [
+        "Python",
+        "Raspberry Pi 5",
+        "LLaMA (Fine-Tuned)",
+        "Piper TTS",
+        "real‑STT",
+        "Servo Motors",
+        "Motor Drivers"
+      ],
+      "description": [
+        "Fine‑tuned a LLaMA model on curated educational QA datasets to deliver age‑appropriate, encouraging responses for children below 10th grade.",
+        "Deployed the complete speech-to-speech pipeline locally on Raspberry Pi 5 with real‑STT for speech recognition and Piper TTS for expressive verbal output.",
+        "Engineered a playful robotic platform with locomotion capabilities and servo-driven gestures to engage users via physical interaction.",
+        "Synchronized audio output with movement patterns to create an interactive, child-friendly AI experience.",
+        "Built modular control software for real-time coordination of LLM inference, speech I/O, and hardware actuation."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Devopia'24 - 1st Position",
+      "date": "Nov'23",
+      "description": "Secured first place in the College hackathon by developing a autonomous Drone Delivery System."
+    },
+    {
+      "title": "Technothon'21 - 1st Position",
+      "date": "Dec'21",
+      "description": "Led a team in developing an AI powered Stock Management System, at Technothon'21 - National AI & Robotics Start-Up Movement."
+    },
+    {
+      "title": "Maharashtra State Technical Quiz - 2nd Position",
+      "date": "May'22",
+      "topic": "Robotics and Electronics",
+      "description": "Secured 2nd position in the Maharashtra State Technical Quiz at Thakur Polytechnic, showcasing expertise in electronics and technical problem-solving."
+    },
+    {
+      "title": "Techno-Innova'23 - 1st Position",
+      "date": "Nov'23",
+      "description": "Led a team in developing an AI-powered predictive maintenance model, winning 1st position in Techno-Innova'23 - National Technical Paper Presentation Competition."
+    },
+    {
+      "title": "Protech 2023 - 1st Position",
+      "date": "Dec'23",
+      "description": "Developed an IoT-enabled agriculture soil examining system, in Protech 2023 - Project Competition for Polytechnic Students."
+    }
+  ]
+}

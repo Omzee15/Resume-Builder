@@ -1,0 +1,150 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.6in, bottom=0.1in, left=0.5in, right=0.5in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{palatino}
+\usepackage{tabularx}
+
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage
+%[ansinew]
+[utf8]
+{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+
+% HEADER SECTION
+\begin{table}[h]
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+        \begin{minipage}{0.1\linewidth}
+            \centering
+            \textbf{LOGO} % Placeholder for logo
+        \end{minipage}
+        &
+        \begin{minipage}{0.85\linewidth}
+            \setlength{\tabcolsep}{20pt}
+            \def\arraystretch{1.15}
+            \begin{tabular}{ll}
+                \textbf{John Doe} & \textbf{LinkedIn:} \href{https://linkedin.com/in/johndoe}{johndoe}\\
+                \textbf{Computer Science Engineering} & \textbf{Email:} john.doe@email.com\\
+                \textbf{Machine Learning \textbackslash{}& Data Science} & \textbf{Phone:} +1 234-567-8900\\[-0.1cm]
+            \end{tabular}
+        \end{minipage}
+    \end{tabularx}
+\end{table}
+
+% EDUCATION TABLE
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\textbf{Examination}    & \textbf{University}   & \textbf{Institute} \\ 
+\midrule
+Bachelor of Science in Computer Science & University of Technology & City, State \\ 
+
+\bottomrule \\[-0.85cm]
+\end{tabularx}
+\end{table}
+
+% AREAS OF INTEREST
+\noindent
+\resheading{\textbf{AREAS OF INTEREST}}\\[-0.4cm]
+\begin{itemize}
+  \item \textbf{Machine Learning, Web Development, Data Science} \\[-0.4 cm]
+\end{itemize}
+
+% RELEVANT COURSES
+\noindent
+\resheading{\textbf{RELEVANT COURSES}}\\[.2cm]
+\begin{tabularx}{\textwidth}{XXX}
+      Data Structures & Algorithms & Database Systems\\
+      Software Engineering &  & \\
+
+\end{tabularx}\\
+
+% RELEVANT PROJECTS SECTION
+\noindent \resheading{\textbf{RELEVANT PROJECTS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+\item \textbf{E-commerce Website} \href{https://github.com/johndoe/ecommerce}{[Link]}\\
+\textbf{Tools \& Technologies:} React, Node.js, MongoDB
+\begin{itemize}[noitemsep,nolistsep]
+    \item Developed a full-stack e-commerce platform with user authentication and payment integration
+    \item Implemented responsive design serving 1000+ users
+    \item Integrated Stripe payment gateway
+    \item Achieved 99.9\% uptime with proper error handling
+\end{itemize}
+
+
+\end{itemize}
+
+% TECHNICAL SKILLS
+\vspace{0.2cm}
+\noindent
+\resheading{\textbf{TECHNICAL SKILLS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+    \item \textbf{Programming Languages}: Python, JavaScript, Java, C++ \\[-0.2cm]
+    \item \textbf{Tools \& Technologies}: Git, Docker, AWS, Linux \\[-0.2cm]
+    \item \textbf{Frameworks}: React, Django, Flask, Spring Boot \\[-0.2cm]
+    \item \textbf{Databases}: MySQL, PostgreSQL, MongoDB \\[-0.2cm]
+\end{itemize}
+
+% WORK EXPERIENCE & INTERNSHIPS
+\noindent
+\resheading{\textbf{WORK EXPERIENCE \& INTERNSHIPS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+\item \textbf{Tech Corp - Software Engineering Intern} | \textbf{\emph{San Francisco, CA}} \hfill \emph{June 2023 - August 2023}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Worked on backend development for a scalable microservices architecture
+    \item Reduced API response time by 30\% through optimization
+    \item Implemented automated testing resulting in 95\% code coverage
+    \item Collaborated with team of 5 developers using Agile methodology
+\end{itemize}
+
+
+\end{itemize}
+
+% ACHIEVEMENTS
+\noindent
+\resheading{\textbf{ACHIEVEMENTS}}\\[-0.4cm]
+\begin{itemize}
+\setlength\itemsep{-0.4em}
+\item \textbf{AWS Certified Developer Associate} \hfill \emph{2023} \\
+Brief description of the achievement or certification.\\[-0.2cm]
+
+\item \textbf{Dean's List Fall 2023} \hfill \emph{University of Technology} \\
+Brief description of the achievement or certification.\\[-0.2cm]
+
+\item \textbf{Hackathon Winner University Tech Challenge} \hfill \emph{2023} \\
+Brief description of the achievement or certification.\\[-0.2cm]
+
+
+\end{itemize}
+
+\end{document}

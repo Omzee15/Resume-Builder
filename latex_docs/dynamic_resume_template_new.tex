@@ -1,0 +1,77 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.6in, bottom=0.1in, left=0.5in, right=0.5in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{palatino}
+\usepackage{tabularx}
+
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage
+%[ansinew]
+[utf8]
+{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+
+% HEADER SECTION
+\begin{table}[h]
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+        \begin{minipage}{0.1\linewidth}
+            \centering
+            \textbf{LOGO} % Placeholder for logo
+        \end{minipage}
+        &
+        \begin{minipage}{0.85\linewidth}
+            \setlength{\tabcolsep}{20pt}
+            \def\arraystretch{1.15}
+            \begin{tabular}{ll}
+                \textbf{{{FULL_NAME}}} & \textbf{LinkedIn:} \href{{{LINKEDIN_URL}}}{{{LINKEDIN_HANDLE}}}\\
+                \textbf{{{DEPARTMENT_BRANCH}}} & \textbf{Email:} {{EMAIL}}\\
+                \textbf{{{SPECIALIZATION}}} & \textbf{Phone:} {{PHONE}}\\[-0.1cm]
+            \end{tabular}
+        \end{minipage}
+    \end{tabularx}
+\end{table}
+
+{{EDUCATION_SECTION}}
+
+{{AREAS_OF_INTEREST_SECTION}}
+
+{{RELEVANT_COURSES_SECTION}}
+
+{{PROJECTS_SECTION}}
+
+{{TECHNICAL_SKILLS_SECTION}}
+
+{{EXPERIENCE_SECTION}}
+
+{{ACHIEVEMENTS_SECTION}}
+
+\end{document}

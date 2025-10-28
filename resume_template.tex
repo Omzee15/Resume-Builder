@@ -1,0 +1,217 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.6in, bottom=0.1in, left=0.5in, right=0.5in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{palatino}
+\usepackage{tabularx}
+\fontfamily{SansSerif}
+\selectfont
+
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage
+%[ansinew]
+[utf8]
+{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+
+% HEADER SECTION - Replace with your information
+\begin{table}[h]
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+        \begin{minipage}{0.1\linewidth}
+            \centering
+            % \includegraphics[height=0.8in]{your_logo.png} % Replace with your institution logo
+            \textbf{LOGO} % Placeholder for logo
+        \end{minipage}
+        &
+        \begin{minipage}{0.85\linewidth}
+            \setlength{\tabcolsep}{20pt}
+            \def\arraystretch{1.15}
+            \begin{tabular}{ll}
+                \textbf{Your Department/Branch} & \textbf{LinkedIn:} \href{https://linkedin.com/in/yourprofile}{Your Name}\\
+                \textbf{Your Institution Name} & \textbf{Email:} your.email@example.com\\
+                \textbf{Specialization: Your Spec} & \textbf{Phone:} +XX XXXXXXXXXX\\[-0.1cm]
+            \end{tabular}
+        \end{minipage}
+    \end{tabularx}
+\end{table}
+
+
+% EDUCATION TABLE - Add your education details
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\textbf{Examination}    & \textbf{University}   & \textbf{Institute} \\ 
+\midrule
+Graduation/Degree Name  & University/Board Name & Institute Name \\ 
+High School/12th    & Board Name   & School Name \\ 
+Schooling/10th   & Board Name   & School Name \\
+\bottomrule \\[-0.85cm]
+\end{tabularx}
+\end{table}
+
+
+% AREAS OF INTEREST
+\noindent
+\resheading{\textbf{AREAS OF INTEREST}}\\[-0.4cm]
+\begin{itemize}
+  \item \textbf{List your key areas of interest separated by commas (e.g., Technology 1, Technology 2, Field 1, Field 2)} \\[-0.4 cm]
+  
+\end{itemize}
+
+
+% RELEVANT COURSES
+\noindent
+\resheading{\textbf{RELEVANT COURSES}}\\[.2cm]
+\begin{tabularx}{\textwidth}{XXX}
+      Course Name 1 & Course Name 2 & Course Name 3\\
+      Course Name 4 & Course Name 5 & Course Name 6
+\end{tabularx}\\
+
+
+% RELEVANT PROJECTS SECTION
+\noindent \resheading{\textbf{RELEVANT PROJECTS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+
+% PROJECT 1
+\item \textbf{Project Title 1}\\
+\textbf{Tools \& Technologies:} List all technologies, frameworks, APIs used
+\begin{itemize}[noitemsep,nolistsep]
+    \item Describe the first key feature or achievement of the project.
+    \item Explain the second major component or technical implementation.
+    \item Highlight the third important aspect or outcome.
+    \item Include deployment details, live links, or access information if applicable.\\[-0.1cm]
+\end{itemize}
+
+% PROJECT 2
+\item \textbf{Project Title 2} \\
+\textbf{Tools \& Technologies:} List all technologies, frameworks, APIs used  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Describe the first key feature or achievement of the project.
+    \item Explain the second major component or technical implementation.
+    \item Highlight the third important aspect or outcome.
+    \item Include deployment details, contact info, or demo links if applicable. \\
+\end{itemize}
+
+% PROJECT 3
+\item \textbf{Project Title 3}\\
+    \textbf{Tools \& Technologies :} List all technologies, frameworks, APIs used
+    \begin{itemize}[noitemsep,nolistsep]
+\item Provide a comprehensive description of what the project does and its main functionality.
+\item For all the porject detail make sure that you keep it crisp and to the point, and if posible make it to include the project details that would more suit the job description given
+\item In the project description you can inlcude what the project does and also the technical implementation. \\[-0.2cm]
+
+\end{itemize}
+
+% PROJECT 4
+\item \textbf{Project Title 4} \\
+\textbf{Tools \& Technologies:} List all technologies, frameworks, APIs used  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Describe the first key feature or what the system does.
+    \item Explain additional functionality or capabilities. \\
+\end{itemize}
+
+% PROJECT 5
+\item \textbf{Project Title 5}\\  
+    \textbf{Tools \& Technologies:} List all technologies, frameworks, APIs used
+    \begin{itemize}[noitemsep,nolistsep]  
+    \item Describe the main purpose and target audience of the project.
+    \item Explain the key features and technical implementations (feature 1, feature 2, etc.). \\[-0.1cm]  
+\end{itemize}
+
+\end{itemize}
+
+
+% TECHNICAL SKILLS
+\vspace{0.2cm}
+\noindent
+\resheading{\textbf{TECHNICAL SKILLS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+    \item \textbf{Programming \& Scripting Languages}: List languages (e.g., Language1, Language2, Language3) \\[-0.2cm]
+    \item \textbf{Tools \& Libraries}: List tools, frameworks, APIs you're proficient in \\[-0.2cm]
+    \item \textbf{Hardware}: List hardware platforms if applicable (e.g., Platform1, Platform2) \\[-0.2cm]
+\end{itemize}
+
+
+% WORK EXPERIENCE & INTERNSHIPS
+\noindent
+\resheading{\textbf{WORK EXPERIENCE \& INTERNSHIPS}}\\[-0.1cm]
+
+\begin{itemize}[noitemsep,nolistsep]
+
+% EXPERIENCE 1
+\item \textbf{Company/Program Name - Role/Position} | \textbf{\emph{Platform/Source}} \hfill \emph{(Month'Year)}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Describe the first major task, technology used, or system developed.
+    \item Explain the second key responsibility or integration work performed.
+    \item Highlight the third accomplishment, tool used, or testing performed.\\[-0.4cm]
+\end{itemize}
+
+% EXPERIENCE 2
+\item \textbf{Company/Program Name - Role/Position} | \textbf{\emph{Platform/Source}} \hfill \emph{(Month'Year)}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Describe the project focus or simulation completed.
+    \item Explain the technologies and methodologies utilized.
+    \item Highlight the key deliverable or outcome achieved.\\ \\[-0.4cm]
+\end{itemize}
+
+% EXPERIENCE 3
+\item \textbf{Organization/Lab Name}  \\
+\textbf{Project Area/Focus}\\
+\textbf{Tools \& Technologies:} List all technologies, tools, hardware used  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Describe the first project or system developed.
+    \item Explain the methodology or technology used (e.g., Using specific library/tool).
+    \item Describe additional projects or learning experiences.
+    \item Highlight technical achievements or integrations.
+    \item Explain the software architecture or control systems developed. \\
+\end{itemize}
+
+\end{itemize}
+
+
+% ACHIEVEMENTS
+\noindent
+\resheading{\textbf{ACHIEVEMENTS}}\\[-0.4cm]
+
+\begin{itemize}
+\setlength\itemsep{-0.4em}
+
+\item \textbf{Competition/Event Name - Position/Award}  \hfill \emph{(Month'Year)}  \\
+Brief description of what you achieved and the project/solution developed.\\[-0.2cm]
+
+\item \textbf{Competition/Event Name - Position/Award} \hfill \emph{(Month'Year)}   \\  
+Brief description of your role, the project developed, and the competition context. \\[-0.2cm]
+
+\end{itemize}
+
+
+\end{document}

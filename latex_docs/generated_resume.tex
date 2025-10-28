@@ -1,0 +1,129 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.6in, bottom=0.1in, left=0.5in, right=0.5in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{palatino}
+\usepackage{tabularx}
+
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage
+%[ansinew]
+[utf8]
+{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+
+% HEADER SECTION
+\begin{table}[h]
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+        \begin{minipage}{0.1\linewidth}
+            \centering
+            \textbf{LOGO} % Placeholder for logo
+        \end{minipage}
+        &
+        \begin{minipage}{0.85\linewidth}
+            \setlength{\tabcolsep}{20pt}
+            \def\arraystretch{1.15}
+            \begin{tabular}{ll}
+                \textbf{Om Gupta} & \textbf{LinkedIn:} \href{om-gupta915}{http://linkedin.com/in/om-gupta915/}\\
+                \textbf{} & \textbf{Email:} robom.915@gmail.com\\
+                \textbf{} & \textbf{Phone:} 90761509094\\[-0.1cm]
+            \end{tabular}
+        \end{minipage}
+    \end{tabularx}
+\end{table}
+
+
+% EDUCATION TABLE
+\begin{table}[h]
+\centering
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\textbf{Examination}    & \textbf{University}   & \textbf{Institute} \\ 
+\midrule
+B.Tech & SMIT & Sikkim \\ 
+\bottomrule \\[-0.85cm]
+\end{tabularx}
+\end{table}
+
+
+
+% AREAS OF INTEREST
+\noindent
+\resheading{\textbf{AREAS OF INTEREST}}\\[-0.4cm]
+\begin{itemize}
+  \item \textbf{AI, Software} \\[-0.4 cm]
+\end{itemize}
+
+
+
+% RELEVANT COURSES
+\noindent
+\resheading{\textbf{RELEVANT COURSES}}\\[.2cm]
+\begin{tabularx}{\textwidth}{XXX}
+      AI & DBMS & \\
+\end{tabularx}\\
+
+
+
+% RELEVANT PROJECTS SECTION
+\noindent \resheading{\textbf{RELEVANT PROJECTS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+\item \textbf{NeuroDB}\\
+\textbf{Tools \& Technologies:} psql, electron
+\end{itemize}
+
+
+
+% TECHNICAL SKILLS
+\vspace{0.2cm}
+\noindent
+\resheading{\textbf{TECHNICAL SKILLS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+    \item \textbf{Programming Languages}: Python, Go \\[-0.2cm]
+    \item \textbf{Tools \& Technologies}: Langchain, Gin, GORM, Postgres, Python \\[-0.2cm]
+    \item \textbf{Frameworks}: Langchain, Electron \\[-0.2cm]
+    \item \textbf{Databases}: SQL \\[-0.2cm]
+\end{itemize}
+
+
+
+% WORK EXPERIENCE & INTERNSHIPS
+\vspace{0.3cm}
+\noindent
+\resheading{\textbf{WORK EXPERIENCE \& INTERNSHIPS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+\item \textbf{Pi-labs - Intern} | \textbf{\emph{kjhgfds}}\\[-0.6cm]
+\end{itemize}
+
+
+
+
+\end{document}

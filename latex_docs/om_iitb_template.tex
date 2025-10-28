@@ -1,0 +1,326 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.6in, bottom=0.1in, left=0.5in, right=0.5in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{palatino}
+\usepackage{tabularx}
+\fontfamily{SansSerif}
+\selectfont
+
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage
+%[ansinew]
+[utf8]
+{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+% Blank white space for the header to be added by placement team
+%   \hspace{0.1em}\\ % also use up a newline
+%   \vspace{2.7cm}\\ % the remaining free space.
+
+% Dummy header is written here, just for example  in between the tags:  \iffalse and \fi .. 
+% \iffalse 
+
+\begin{table}
+    \hspace{10mm} % Adjust this value to shift the table to the right
+    \begin{minipage}{0.05\linewidth} % Further reduced width for the left column
+        \centering
+        \includegraphics[height=0.8in]{/Users/pikachu/Desktop/J/Create/Resume_Builder/png-clipart-manipal-academy-of-higher-education-sikkim-manipal-university-sikkim-manipal-institute-of-technology-manipal-university-jaipur-student-text-people-thumbnail.png}
+    \end{minipage}
+    \begin{minipage}{0.80\linewidth} % Adjusted width for text
+        \setlength{\tabcolsep}{40pt} % Adjust column spacing if needed
+        \def\arraystretch{1.15}
+        \begin{tabular}{ll}
+            \textbf{\Large Om Gupta} & \textbf{GitHub:} \href{https://github.com/Omzee15}{Omzee15}\\
+            \textbf{Computer Science \& Engineering} & \textbf{LinkedIn:} \href{https://www.linkedin.com/in/om-gupta915/}{Om Gupta}\\
+            \textbf{Sikkim Manipal Institute of Technology} & \textbf{Email:} robom.915@gmail.com\\
+            \textbf{Specialization: AIML} & \textbf{Phone:} +91 9076150904\\[-0.1cm]
+        \end{tabular}
+    \end{minipage}
+\end{table}
+
+
+\setlength{\tabcolsep}{25pt}
+\begin{table}
+\centering
+\begin{tabular}{lllll}
+\toprule
+\textbf{Examination}    & \textbf{University}   & \textbf{Institute}    & \textbf{Year}     & \textbf{CPI/\%} \\ 
+\toprule
+Graduation  & AICTE & SMIT  & 2023-26   & 8.1\\ 
+Diploma(Robotics)    & MSBTE   & VES Polytechnic & 2020-23       & 81.4    \\ 
+Schooling   & ICSE   & HFS    & 2020          & 91.1   \\
+\bottomrule \\[-0.85cm]
+\end{tabular}
+\end{table}
+% \fi
+
+
+\noindent
+\resheading{\textbf{AREAS OF INTEREST}}\\[-0.4cm]
+\begin{itemize}
+  \item \textbf{Full Stack AI development, Machine Learning, Software engineering, Performance modeling} \\[-0.4 cm]
+  
+\end{itemize}
+
+
+\noindent
+\resheading{\textbf{RELEVANT COURSES}}\\[.2cm]
+ \begin{tabular}{llll}
+      Machine Learning &  Natural Language Processing & Internet of Things\\
+      Data-Base Management & Digital Image Processing & Robotics &
+ \end{tabular}\\
+
+
+\noindent \resheading{\textbf{RELEVANT PROJECTS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+
+    \item \textbf{Explainable AI}\\
+    \textbf{Tools \& Technologies:} Python, MatplotLib, Scikit-Learn, SHAP, Pandas, Lime
+    \begin{itemize}[noitemsep,nolistsep]
+        \item Explainable AI is the breakdown of the blackbox behind ML models trustable and easier to understand.
+        \item Built an interactive Explainer Dashboard for the Titanic Survival Prediction model using Random Forest.
+        \item Highlighted the feature dependencies of the model, explaining the black-box nature of ML models.
+        \item Enhanced interpretability by visualizing feature importance, SHAP values, and decision boundaries.\\[-0.1cm]
+    \end{itemize}
+
+
+\item \textbf{AI-Powered Mock Interview Assistant}\\
+\textbf{Tools \& Technologies:} Google Gemini Audio-to-Audio API, LangChain, Python, JavaScript, Netlify
+\begin{itemize}[noitemsep,nolistsep]
+    \item Developed a full-stack web application to simulate real-time mock interviews using Google Gemini’s audio-to-audio API.
+    \item Integrated LangChain for managing multi-turn contextual conversations in a dynamic interview flow.
+    \item Enabled resume upload and parsing to generate personalized AI-driven feedback and improvement suggestions.
+    \item Deployed the application to a live website, accessible at \href{https://omtnp.netlify.app/}{omtnp.netlify.app}.\\[-0.1cm]
+\end{itemize}
+
+
+\item \textbf{Indian Sign Language to Text}\\
+    \textbf{Tools \& Technologies:} Cvzone, OpenCV, Google Teachable Machine, Python
+    \begin{itemize}[noitemsep,nolistsep]
+
+    \item Built a machine learning model to recognize Indian Sign Language gestures using Cvzone for hand
+tracking \\and Google Teachable Machine for classification. \item Deployed a real-time gesture-to-text
+conversion system, enhancing accessibility for the hearing-impaired.\\[-0.1cm]
+\end{itemize}
+
+
+\item \textbf{Voice-based AI Calling Assistant } \\
+\textbf{Tools \& Technologies:} Python, Twilio API, Gemini AI (Custom-Tuned), FastAPI  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Designed and deployed a voice-based AI assistant system that handles real-time phone call interactions using a custom-tuned Gemini AI model.  
+    \item Integrated Twilio API to enable voice call functionality and communication with end users via phone.  
+    \item Developed a custom NLP pipeline to process voice inputs and generate context-aware, human-like responses.  
+    \item Built a scalable FastAPI backend to manage voice-to-text transcription, model inference, and real-time response delivery.  
+    \item Project available for testing via phone call at: \textbf{+1 (914) 362 3092}  \\
+\end{itemize}
+
+
+
+\item \textbf{Data-Driven Personal Finance Analyzer \& Interactive Chatbot} \\ 
+\textbf{Tools \& Technologies:} Python, Pandas, Plotly Dash, FastAPI, Gemini (Fine-Tuned)
+\begin{itemize}[noitemsep,nolistsep]
+    \item Parsed and normalized bank statement CSVs using Pandas; implemented automated transaction categorization and enrichment pipelines.  
+    \item Conducted statistical and time-series analyses to compute cash flow, spending trends, and category-wise summaries; rendered interactive visualizations via Plotly Dash.  
+    \item Developed a FastAPI backend integrating GPT-4–based NLP for a real-time chat interface; supported natural-language queries over transactional data.\\  
+      
+\end{itemize}
+
+
+
+\item \textbf{Natural Language to Circuit AI} \\
+\textbf{Tools \& Technologies:} Python, TensorFlow, Hugging Face, FastAPI, PyQt, Schemdraw, KiCad API  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Developed an AI-powered system that converts natural language prompts into schematic diagrams, PCB designs, and the corresponding circuit code.  
+    \item Integrated Schemdraw and KiCad API to automate circuit visualization and PCB design generation.  
+    \item Built an interactive desktop application using PyQt, which enables users to modify and refine circuits with real-time feedback.  
+    \item Implemented a FastAPI backend to handle model inference and circuit generation efficiently. \\ 
+\end{itemize}
+
+
+
+\end{itemize}
+
+
+\noindent
+\resheading{\textbf{OTHER PROJECTS} }\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+\item \textbf{Web Controlled RC Car}\\
+    \textbf{Tools \& Technologies:} Raspberry Pi, Python, WebRTC, Flask, OpenCV
+    \begin{itemize}[noitemsep,nolistsep]
+    \item Developed an RC car controllable over the internet using WebRTC giving almost unlimited range of control using a Raspberry Pi for communication. Integrated 
+live video streaming and remote control functionality \\[-0.2cm]
+\end{itemize}
+
+
+    \item \textbf{Drone Delivery System} \\
+    \textbf{Tools \& Technologies:} Google Maps API, Python, Gazebo, MAVLink, Raspberry Pi
+    \begin{itemize}[noitemsep,nolistsep]
+        \item Designed a drone delivery system with optimized navigation using Google Maps API to compute the shortest road route.
+        \item Developed an algorithm to convert routes into (distance, turn angle) instructions.
+        \item Translated the route instructions to control the Drone Throttle via Mavlink.\\[-0.1cm]
+    \end{itemize}
+
+\item \textbf{SQLMate : Natural Language MySQL Interaction}\\
+    \textbf{Tools \& Technologies :} Python, Gemini, MySQL
+    \begin{itemize}[noitemsep,nolistsep]
+
+\item SQLMate is a smart AI-powered MySQL assistant that allows users to interact with their databases using natural language queries. It seamlessly converts human-like requests into SQL queries and executes them while ensuring safety, accuracy, and user control.\\[-0.2cm]
+\end{itemize}
+
+
+\item \textbf{Podcast Generator \& Communication over Documents} \\
+\textbf{Tools \& Technologies:} Python, Gemini LLM, Koroko (TTS)  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Built an AI system that converts documents into podcast-style audio.
+    \item Allows communication over document with pointer referencing \\
+\end{itemize}
+
+
+
+
+
+\item \textbf{College Hostel Marketplace App}\\  
+    \textbf{Tools \& Technologies:} React Native, Firebase, Razorpay, Node.js
+    \begin{itemize}[noitemsep,nolistsep]  
+
+    \item Developed a college-exclusive second-hand marketplace for hostel students to buy and sell items.
+    \item Implemented a secure 
+    negotiation system and an anonymous transaction model. along with an automated payment system using Razorpay for unlocking seller contact details, ensuring platform sustainability. \\[-0.1cm]  
+\end{itemize}
+
+
+
+\end{itemize}
+
+\vspace{0.2cm}
+\noindent
+\resheading{\textbf{TECHNICAL SKILLS}}\\[-0.1cm]
+\begin{itemize}[noitemsep,nolistsep]
+    \item \textbf{Programming \& Scripting Languages}: Python, C++, C, SQL \\[-0.2cm]
+    \item \textbf{Tools \& Libraries}: Tenserflow, LangChain, Langraph, OpenCV, \LaTeX, PyFirmata \\[-0.2cm]
+    \item \textbf{Hardware}: Arduino (Uno, Nano), Raspberry Pi, Jetson Nano, Esp32, PCB Designing \\[-0.2cm]
+    \item \textbf{Simulators}: MATLAB, Blender, TinkerCad, Fusion 360\\[-0.2cm]
+\end{itemize}
+
+
+
+
+
+\noindent
+\resheading{\textbf{WORK EXPERIENCE \& INTERNSHIPS}}\\[-0.1cm]
+
+
+\begin{itemize}[noitemsep,nolistsep]
+
+
+
+\item \textbf{Independent Researcher} | \textbf{\emph{Self-Initiated}}\hfill \emph{(Summer 2024)}\\
+\emph{Mentors: J. Prachi, PhD, USA and K. Umesh, PhD, USA.}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Conducted  research on utilizing Hugging Face models and studying the machine learning pipeline.  
+    Explored model fine-tuning, data pre processing, and deployment strategies to enhance understanding of end-to-end AI workflows.  
+    Gained hands-on experience in implementing and optimizing transformer-based models for various applications.\\[-0.4cm]
+\end{itemize}
+
+
+    \item \textbf{Intern} | \textbf{\emph{Parallax Labs}}\hfill \emph{(June'22 - August'22)}\\[-0.6cm]
+    \begin{itemize}[noitemsep]
+        \item Blender Add-On for Advanced Asset Collaboration
+Developed a Python-based Blender add-on enabling 3D modelers to access and integrate assets
+from a shared repository without full project files .
+Improved team collaboration and work flow through seamless integration and secure, version-
+controlled asset sharing.\\[-0.4cm]
+    \end{itemize}
+
+
+    
+
+
+\item \textbf{J.P. Morgan Chase \& Co. Software Engineering Job Simulation} | \textbf{\emph{  via Forage}} \hfill \emph{(April’25)}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Built a transaction processing system (Midas Core) using Spring Boot, validating financial transactions and managing user balances with Spring Data JPA and H2 database.  
+    \item Integrated the system with an external Incentives API and developed a REST API to enable user balance queries.  
+    \item Employed Apache Kafka for asynchronous processing and performed integration testing using embedded Kafka.\\[-0.4cm]
+\end{itemize}
+
+
+
+\item \textbf{Boston Consulting Group (BCG) GenAI Job Simulation} | \textbf{\emph{ via Forage}} \hfill \emph{(Mar’25)}\\[-0.6cm]
+\begin{itemize}[noitemsep]
+    \item Completed a simulation project focused on developing an AI-powered financial chatbot for BCG’s GenAI Consulting team.  
+    \item Utilized Python and pandas to manipulate financial datasets and extract insights from SEC 10-K and 10-Q filings.  
+    \item Implemented rule-based logic to interpret complex financial data and deliver user-friendly analysis through the chatbot interface.\\ \\[-0.4cm]
+\end{itemize}
+
+\item \textbf{AI \& Robotics Developer at iHub}  \\
+\emph{SmitBot: AI-Powered Educational Companion for Kids}\\
+\textbf{Tools \& Technologies:} Python, Raspberry Pi 5, LLaMA (Fine-Tuned), Piper TTS, real‑STT, Servo Motors, Motor Drivers  
+\begin{itemize}[noitemsep,nolistsep]
+    \item Fine‑tuned a LLaMA model on curated educational QA datasets to deliver age‑appropriate, encouraging responses for children below 10th grade.  
+    \item Deployed the complete speech-to-speech pipeline locally on Raspberry Pi 5 with real‑STT for speech recognition and Piper TTS for expressive verbal output.  
+    \item Engineered a playful robotic platform with locomotion capabilities and servo-driven gestures to engage users via physical interaction.  
+    \item Synchronized audio output with movement patterns to create an interactive, child-friendly AI experience.  
+    \item Built modular control software for real-time coordination of LLM inference, speech I/O, and hardware actuation.  \\
+\end{itemize}
+
+
+
+
+
+\end{itemize}
+
+
+\noindent
+\resheading{\textbf{ACHIEVEMENTS}}\\[-0.4cm]
+
+
+\begin{itemize}
+\setlength\itemsep{-0.4em}
+\item \textbf{Devopia’24 - 1st Position}  \hfill \emph{(Nov'23)}  \\
+Secured first place in the College hackathon by developing a autonomous Drone Delivery System.\\[-0.2cm]
+
+\item \textbf{Technothon’21 - 1st Position} \hfill \emph{(Dec'21)}   \\  
+Led a team in developing an AI powered Stock Management System, at Technothon’21 - National AI \& Robotics Start-Up Movement. \\[-0.2cm]
+
+\item \textbf{Maharashtra State Technical Quiz - 2nd Position} \hfill \emph{(May'22)}  \\
+Topic: Robotics and Electronics  
+Secured \textbf{2nd position} in the \textbf{Maharashtra State Technical Quiz at Thakur \\ Polytechnic}, showcasing expertise in electronics and technical problem-solving. \\[-0.2cm]
+
+\item \textbf{Techno-Innova’23 - 1st Position} \hfill \emph{(Nov'23)} \\
+Led a team in developing an AI-powered predictive maintenance model, winning \textbf{1st position} in \textbf{Techno-Innova’23 - National Technical Paper Presentation Competition}.   \\[-0.2cm]
+
+\item \textbf{Protech 2023 - 1st Position} \hfill \emph{(Dec'23)}  \\  
+Developed an IoT-enabled agriculture soil examining system, in \textbf{Protech 2023 - Project Competition for Polytechnic Students}.  \\[-0.2cm]
+
+
+\end{itemize}
+
+
+\end{document}

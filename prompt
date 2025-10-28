@@ -1,0 +1,9 @@
+I making a resume builder project, in which the user can choose from the given templates. 
+in that the user can upload their data and then in which ever template the user selects, his data is replaced in the template and he has his resume made in the template. 
+the user can also give the job description he is applying to and then the system suggests the changes that could be made in the resume to make the resume better or the job
+
+for generating the resume, what I have thought of the best option is, to use latex templates. 
+so there will be a program that does the work of the placeholder replacement in the template. and there should be a llm that would properly format and write the content for the template 
+
+the user will have a dashboard, in which he can add new information about himself to help him directly choose the projects he wants to add while creating the resume. 
+he can also upload certifications 

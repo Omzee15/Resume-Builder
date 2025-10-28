@@ -1,0 +1,66 @@
+{
+  "saved_at": "2025-10-26T17:15:11.177493",
+  "personal_info": {
+    "full_name": "Om Gupta",
+    "phone": "90761509094",
+    "email": "robom.915@gmail.com",
+    "linkedin_handle": "http://linkedin.com/in/om-gupta915/",
+    "linkedin_url": "om-gupta915",
+    "github_handle": "Omzee15",
+    "github_url": "https://github.com/Omzee15"
+  },
+  "education": [
+    {
+      "degree": "B.Tech",
+      "institution": "SMIT",
+      "location": "Sikkim",
+      "graduation_date": "May 2026"
+    }
+  ],
+  "areas_of_interest": [
+    "AI",
+    "Software"
+  ],
+  "relevant_courses": [
+    "AI",
+    "DBMS"
+  ],
+  "projects": [
+    {
+      "title": "NeuroDB",
+      "technologies": "psql, electron",
+      "description": "",
+      "achievements": [],
+      "link": ""
+    }
+  ],
+  "programming_languages": [
+    "Python",
+    "Go"
+  ],
+  "tools_technologies": [
+    "Langchain",
+    "Gin",
+    "GORM",
+    "Postgres",
+    "Python"
+  ],
+  "frameworks": [
+    "Langchain",
+    "Electron"
+  ],
+  "databases": [
+    "SQL"
+  ],
+  "experience": [
+    {
+      "title": "Intern",
+      "company": "Pi-labs",
+      "location": "kjhgfds",
+      "duration": "",
+      "description": "",
+      "achievements": []
+    }
+  ],
+  "certifications_achievements": []
+}
